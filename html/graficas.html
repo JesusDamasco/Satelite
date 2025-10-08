@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Satelite168</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      media="screen"
+      href="../css/estilos.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      media="screen"
+      href="../css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      media="screen"
+      href="../css/all.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=EB+Garamond"
+      rel="stylesheet"
+    />
+    <script src="../javascript/funcion.js"></script>
+    <script src="../javascript/jquery.js"></script>
+    <script src="../javascript/bootstrap.min.js"></script>
+  </head>
+  <body>
+    <!-- Contenedor de bootstrap -->
+    <div class="container-fluid">
+      <!--Cabecera-->
+      <div class="row topnav" id="myTopnav">
+        <!-- Logo, nombre y menú de versión móvil -->
+        <div class="col-sm-12 col-md-6 col-lg-5">
+          <a href="../index.html"><img src="../img/satelite.png" class="logo"/></a>
+          <a href="../index.html" class="titulo-pagina">Nombre acá chilo</a>
+          <!-- ícono de hamburguesa para menú de versión móvil. -->
+          <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+          </a>
+        </div>
+        <!-- Barra de navegación -->
+        <div class="col-sm-12 col-md-6 col-lg-7">
+          <nav>
+            <ul>
+              <a href="bitacora.html"><li>Bitácora</li></a>
+              <a href="graficas.html"><li>Gráficas</li></a>
+              <a href="../index.html"><li>Inicio</li></a>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <div class="row graficas">
+        <div class="col-12 col-md-7 col-lg-7">
+          <canvas class="principal"></canvas>
+        </div>
+        <div class="col-12 col-md-5 col-lg-5">
+          <canvas class="secundario"></canvas>
+        </div>
+        <div class="col-12 col-md-8 col-lg-8">
+          <!-- Tabla de bootstrap -->
+          <div class="table-responsive tabla-bla">
+            <table class="table table-bordered table-dark table-hover table-sm">
+              <thead id="grafica-tabla">
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">First</th>
+                  <th scope="col">Last</th>
+                  <th scope="col">Handle</th>
+                  <th scope="col">Last</th>
+                  <th scope="col">Handle</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">1</th>
+                  <td>Mark</td>
+                  <td>Otto</td>
+                  <td>@mdo</td>
+                  <td>Otto</td>
+                  <td>@mdo</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Jacob</td>
+                  <td>Thornton</td>
+                  <td>@fat</td>
+                  <td>Otto</td>
+                  <td>@mdo</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Jacob</td>
+                  <td>Thornton</td>
+                  <td>@fat</td>
+                  <td>Otto</td>
+                  <td>@mdo</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Jacob</td>
+                  <td>Thornton</td>
+                  <td>@fat</td>
+                  <td>Otto</td>
+                  <td>@mdo</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Jacob</td>
+                  <td>Thornton</td>
+                  <td>@fat</td>
+                  <td>Otto</td>
+                  <td>@mdo</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Jacob</td>
+                  <td>Thornton</td>
+                  <td>@fat</td>
+                  <td>Otto</td>
+                  <td>@mdo</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Jacob</td>
+                  <td>Thornton</td>
+                  <td>@fat</td>
+                  <td>Otto</td>
+                  <td>@mdo</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Jacob</td>
+                  <td>Thornton</td>
+                  <td>@fat</td>
+                  <td>Otto</td>
+                  <td>@mdo</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Jacob</td>
+                  <td>Thornton</td>
+                  <td>@fat</td>
+                  <td>Otto</td>
+                  <td>@mdo</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="col-12 col-md-4 col-lg-4">
+          <form>
+            <select class="form-control">
+              <option selected>Prueba</option>
+              <option>Otra prueba</option>
+              <option>Más pruebas</option>
+              <option>Muuuuuuchas pruebas</option>
+              <option>Demasiaaaaaaadas pruebas</option>
+              <option>Aquí por pruebas no paramos</option>
+              <option>¡Infinitas condenadas pruebas!</option>
+            </select>
+            <select class="form-control">
+                <option selected>Prueba</option>
+                <option>Otra prueba</option>
+                <option>Más pruebas</option>
+                <option>Muuuuuuchas pruebas</option>
+                <option>Demasiaaaaaaadas pruebas</option>
+                <option>Aquí por pruebas no paramos</option>
+                <option>¡Infinitas condenadas pruebas!</option>
+              </select>
+              <button type="submit" class="btn btn-dark btn-lg btn-block">Submit</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- PIE -->
+      <div class="row footer">
+        <div class="col-sm-12 col-md-4 col-lg-4">
+          <div class="pie-titulo">
+            <p class="footerTitulo">Nombre chilo</p>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-4 col-lg-4">
+          <nav class="pievar">
+            <ul>
+              <li><a href="nosotros.html">Acerca de</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="col-sm-12 col-md-4 col-lg-4">
+          <div class="marcaRegistrada">
+            <i class="far fa-copyright"></i>&nbsp;Ocean Corp.
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
